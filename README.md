@@ -1,16 +1,34 @@
-## Hi there 👋
+# Good morning, I'm Lantern232 ✌️
 
-<!--
-**Lantern232/Lantern232** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer. Programmer by day, tinkerer by night.
 
-Here are some ideas to get you started:
+**Daily drivers:** C++, Python & PyTorch, C#, Haskell, TypeScript & React, Zig, Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🗣️ Speaks Estonian & Swedish
+- 💬 Ask me about Linux
+- 🔭 Currently building a parser for an obscure format
+- 🌱 Learning Hindi and Serbian
+
+### Languages
+
+- Conversational Hungarian
+
+### Things I'm into
+
+- open source
+- performance
+
+### Currently
+
+- 📚 Learning PHP and Dart
+- 🔨 Building a small CLI tool
+- 🧪 Exploring databases
+
+### When I'm not coding
+
+- Enjoys trail running
+- Weekends are for side projects and long walks
+
+_Always happy to talk shop._
